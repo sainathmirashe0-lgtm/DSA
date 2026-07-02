@@ -83,6 +83,49 @@ remove_duplicate() {
       return unique;
     
 }
+zerotoendtwop () {
+ let arr = [3,4,0,4,0,5,7];
+  let start =0;
+  for(let i = 0; i<arr.length; i++) {
+    if(arr[i] !== 0) {
+        let temp = arr[i];
+        arr[i] = arr[start];
+        arr[start]= temp;
+        start++;
+    }
+  }
+  return arr;
+}
+remove_duplicate_twop() {
+    let arr = [1,1,2,2,3,4,4];
+    let arr2 = []
+    for(let i=0;i<arr.length; i++) {
+    let next = i+1;
+    let dul = false;
+    if(arr[i] === arr[next]) {
+        dul = true;
+    }
+    if(!dul) {
+      arr2.push(arr[i]);
+    }
+    } 
+    return arr2;
+   
+}
+//its wrong answer
+pair_sum() {
+    let arr = [1,2,3,4,6,8];
+    let target = 10;
+    let sum =0;
+    for(let i=0; i<arr.length; i++) {
+        let next = i+1;
+        let sum = arr[next] + arr[i];
+        if(sum === target) {
+            return (`${arr[next]}+${arr[i]}=${sum}`)
+        }
+        
+    }
+}
 }
 let obj = new Sai();
-console.log(obj.remove_duplicate())
+console.log(obj.pair_sum())
