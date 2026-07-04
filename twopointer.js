@@ -126,6 +126,29 @@ pair_sum() {
         
     }
 }
+pair_sumtwop() {
+   let arr = [1,2,3,4,6,8];
+   let target = 100;
+   let start = 0;
+   let end = arr.length-1;
+   let found =false;
+   while(start<end) {
+     let sum = arr[start] + arr[end];
+     if(sum === target) {
+        found=true;
+        return(`${arr[start]}+${arr[end]}`);
+            
+     } else if(sum<target) {
+        start++;
+     } else {
+       end--;
+     }
+    
+   } 
+   if(!found) {
+    return ("pair is not found");
+   }
+}
 }
 let obj = new Sai();
 console.log(obj.pair_sum())
