@@ -1,4 +1,4 @@
-class Sai {
+class Twopointer {
 
 sorting() {
 let arr = [1,2,3,4,5];
@@ -150,5 +150,5 @@ pair_sumtwop() {
    }
 }
 }
-let obj = new Sai();
+let obj = new Twopointer();
 console.log(obj.pair_sum())
