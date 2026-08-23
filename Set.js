@@ -171,7 +171,134 @@
 // }
 // console.log(dif) 
 
-let set = new Set([1, 2, 2, 3, 4, 4, 5]);
-let u = [];
+// let arr =[1, 2, 2, 3, 4, 4, 5];
+// let u = [];
 
+// for(let i =0; i<arr.length; i++) {
+//     let count =0;
+//     for(let j = 0; j<arr.length; j++) {
+//         if(arr[i] === arr[j]) {
+//          count++;
+//         }
+//     }
+   
+// if (count === 1) {
+//     u.push(arr[i])
 
+// } 
+  
+// }
+// console.log(u)
+
+// let set = new Set([1,2,2,3,3,4,5,6]);
+
+// let seen = new Set([]);
+
+// let found  = false;
+
+// for(let val of set) {
+//     if(seen.has(val)) {
+//       found = true;
+//       break;
+//     } else {
+//         seen.add(val);
+//     }
+// }
+// console.log(seen)
+
+// const a = [1, 2, 3];
+// const b = [3, 4, 5];
+// let bs = new Set(b);
+// let as = new Set(a);
+// let common = [];
+// let sd = new Set([])
+
+// for(let i of a) {
+//     if(bs.has(i)) {
+//        common.push(i)
+//     } else {
+//         sd.add(i)
+//     }
+// }
+// for(let i of b) {
+//     if(as.has(i)) {
+//        common.push(i)
+//     } else {
+//         sd.add(i)
+//     }
+// }
+// console.log(sd)
+// console.log("duplicalicate element", common)
+
+// const arr = [5, 3, 8, 2, 3, 9, 8];
+// let arrs = new Set(arr);
+// let b = new Set([]);
+// for(i of arr) {
+//     if(b.has(i)) {
+//         console.log(i);
+//         break;
+//     } else {
+//         b.add(i)
+//     }
+// }
+
+// const arr = [1, 2, 3, 5, 6];
+// let n = arr.length+1;
+// let sum=0;
+// let total = n*(n+1)/2;
+// for(let i of arr) {
+//     sum += i;
+// }
+// let final = total - sum;
+// console.log(final)
+// const arr = [1, 2, 3, 5, 6];
+
+// let seen = new Set(arr);
+
+// for(let i=1; i<=arr.length+1;i++) {
+//   if(!seen.has(i)) {
+//     console.log(i)
+//     break
+//   }
+// }
+// const a = [1, 2, 3, 4, 5];
+// const b  =  new Set([2, 3, 5, 7])
+// const c = new Set( [2, 3, 8, 5])
+// let common = new Set()
+// for(let i of a) {
+//     if(b.has(i) && c.has(i)) {
+//      common.add(i);
+//     }
+// }
+// console.log(common)
+
+// const arr = [100, 4, 200, 1, 3, 2];
+// const set = new Set(arr);
+// let longest = 0;
+// for(let i of set) {
+//     if(!set.has(i-1)) {
+//         let curr = i;
+//         let count = 1;
+//         while(set.has(curr+1)) {
+//             curr++;
+//             count++;
+//         }
+//         longest = Math.max(longest,count)
+//     }
+// }
+// console.log(longest);
+// const arr = [2, 4, 3, 7, 8, 5];
+// const target = 10;
+
+// const seen = new Set();
+
+// for (let i of arr) {
+//     let need = target - i;
+
+//     if (seen.has(need)) {
+//         console.log(need, i);
+//         break;
+//     }
+
+//     seen.add(i);
+// }
